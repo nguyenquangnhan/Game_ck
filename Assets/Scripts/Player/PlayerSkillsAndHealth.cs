@@ -101,6 +101,7 @@ public class PlayerSkillsAndHealth : MonoBehaviour
     private void CastCryPuddle()
     {
         TearMeter -= tearCost;
+        AudioManager.PlayCry();
         var puddle = new GameObject("CryPuddle");
         puddle.transform.position = new Vector3(transform.position.x, transform.position.y - 0.55f, 0f);
         puddle.transform.localScale = new Vector3(1.6f, 0.9f, 1f);
@@ -122,6 +123,7 @@ public class PlayerSkillsAndHealth : MonoBehaviour
     {
         IsShieldActive = true;
         ShieldCooldownRemaining = shieldCooldown;
+        AudioManager.PlayShield();
         if (shieldVisual != null) shieldVisual.SetActive(true);
 
         yield return new WaitForSeconds(shieldDuration);
@@ -134,6 +136,7 @@ public class PlayerSkillsAndHealth : MonoBehaviour
     {
         if (IsShieldActive || isInvincible) return;
 
+        AudioManager.PlayHurt();
         bool dead = GameManager.Instance != null && GameManager.Instance.TakeDamage(1);
         if (dead) return;
 
@@ -146,6 +149,7 @@ public class PlayerSkillsAndHealth : MonoBehaviour
 
     public void FallIntoDeathZone()
     {
+        AudioManager.PlayHurt();
         bool dead = GameManager.Instance != null && GameManager.Instance.TakeDamage(1);
         if (dead) return;
 

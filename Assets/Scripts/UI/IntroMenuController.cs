@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -34,6 +35,18 @@ public class IntroMenuController : MonoBehaviour
     public void OnLeaderboardClicked()
     {
         OpenSubPanel(leaderboardPanel);
+        RefreshLeaderboardUI();
+    }
+
+    private void RefreshLeaderboardUI()
+    {
+        if (leaderboardPanel == null) return;
+        var bodyTransform = leaderboardPanel.transform.Find("Body");
+        if (bodyTransform != null)
+        {
+            var bodyTxt = bodyTransform.GetComponent<TextMeshProUGUI>();
+            if (bodyTxt != null) bodyTxt.text = SaveManager.FormatLeaderboardText();
+        }
     }
 
     public void OnCharacterClicked()

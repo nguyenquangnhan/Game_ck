@@ -6,6 +6,7 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance { get; private set; }
 
     public int Score { get; private set; }
+    public int LastRunScore { get; private set; }
     public int MaxHP { get; } = 3;
     public int CurrentHP { get; private set; } = 3;
     public Vector3 CurrentCheckpoint { get; private set; }
@@ -43,8 +44,17 @@ public class GameManager : MonoBehaviour
         return false;
     }
 
+    public void RecordVictory()
+    {
+        LastRunScore = Score;
+        SaveManager.SaveRunResult(Score, true, "Level 4 (Hoàn thành)");
+    }
+
     public void TriggerGameOver()
     {
+        LastRunScore = Score;
+        SaveManager.SaveRunResult(Score, false, SceneManager.GetActiveScene().name);
+
         if (Application.CanStreamedLevelBeLoaded("GameOver"))
         {
             SceneManager.LoadScene("GameOver");

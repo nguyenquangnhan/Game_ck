@@ -24,6 +24,7 @@ public class LaserSwitch : MonoBehaviour
         if (other.GetComponent<PlayerSkillsAndHealth>() == null && other.GetComponent<PlayerController>() == null) return;
 
         isDisabled = true;
+        AudioManager.PlaySwitch();
         if (targetLasers != null)
         {
             foreach (var obj in targetLasers)

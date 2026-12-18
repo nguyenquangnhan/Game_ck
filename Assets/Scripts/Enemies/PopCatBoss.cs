@@ -199,6 +199,7 @@ public class PopCatBoss : MonoBehaviour
     {
         if (openMouthSprite != null && sr != null) sr.sprite = openMouthSprite;
         if (popClip != null) AudioSource.PlayClipAtPoint(popClip, transform.position, 0.9f);
+        else AudioManager.PlaySwitch();
     }
 
     private void CloseMouth()
@@ -239,6 +240,7 @@ public class PopCatBoss : MonoBehaviour
         currentHP = Mathf.Max(0, currentHP - 1);
         GameManager.Instance?.AddScore(50);
         if (hitClip != null) AudioSource.PlayClipAtPoint(hitClip, transform.position, 1.0f);
+        else AudioManager.PlayEnemyDefeat();
         UpdateBossUI();
         StartCoroutine(FlashRedRoutine());
 

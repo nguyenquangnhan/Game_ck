@@ -29,6 +29,7 @@ public class Checkpoint : MonoBehaviour
         if (other.GetComponent<PlayerSkillsAndHealth>() == null && other.GetComponent<PlayerController>() == null) return;
 
         activated = true;
+        AudioManager.PlaySwitch();
         if (sr != null) sr.color = activeColor;
         GameManager.Instance?.SetCheckpoint(transform.position + new Vector3(0f, 0.6f, 0f));
     }

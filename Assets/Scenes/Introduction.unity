@@ -4194,6 +4194,61 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1634820335}
   m_CullTransparentMesh: 1
+--- !u!1 &1702765785
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1702765787}
+  - component: {fileID: 1702765786}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1702765786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1702765785}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0fe3865b50dd4446b28ebb7db1f2e32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  bgmClip: {fileID: 8300000, guid: d3f6d216cb423494da8b2ac2397b922d, type: 3}
+  bgmVolume: 0.32
+  jumpClip: {fileID: 8300000, guid: d131fba5d54f86947bd8912d51997acb, type: 3}
+  bananaClip: {fileID: 8300000, guid: d6d5e3796dbd96149b9fad60b674ec56, type: 3}
+  cryClip: {fileID: 8300000, guid: 259dcc55d7e56ea4886e8f687ab902e9, type: 3}
+  shieldClip: {fileID: 8300000, guid: 776f06342daf0444a8c15bd3df0be94f, type: 3}
+  hurtClip: {fileID: 8300000, guid: 6aa1acc9cde48534e918f1fd1582321c, type: 3}
+  explosionClip: {fileID: 8300000, guid: deabc906d40ca014fa16e24e4d372d3b, type: 3}
+  switchClip: {fileID: 8300000, guid: 259dcc55d7e56ea4886e8f687ab902e9, type: 3}
+  victoryClip: {fileID: 8300000, guid: 776f06342daf0444a8c15bd3df0be94f, type: 3}
+  sfxVolume: 0.85
+--- !u!4 &1702765787
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1702765785}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1735699860
 GameObject:
   m_ObjectHideFlags: 0
@@ -5086,3 +5141,4 @@ SceneRoots:
   - {fileID: 753293087}
   - {fileID: 1806166393}
   - {fileID: 282080403}
+  - {fileID: 1702765787}

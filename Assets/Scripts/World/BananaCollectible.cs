@@ -61,6 +61,7 @@ public class BananaCollectible : MonoBehaviour
         if (other.GetComponent<PlayerController>() == null && !other.CompareTag("Player")) return;
 
         collected = true;
+        AudioManager.PlayBanana();
         GameManager.Instance?.AddScore(10);
         var skills = other.GetComponent<PlayerSkillsAndHealth>();
         if (skills != null) skills.RefillTears(15f);

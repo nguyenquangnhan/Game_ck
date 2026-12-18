@@ -35,7 +35,9 @@ public class AppleCatRescue : MonoBehaviour
         }
 
         rescued = true;
+        AudioManager.PlayVictory();
         GameManager.Instance?.AddScore(100);
+        GameManager.Instance?.RecordVictory();
         if (victoryPanel != null) victoryPanel.SetActive(true);
     }
 }

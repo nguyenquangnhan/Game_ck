@@ -146,6 +146,7 @@ public class PlayerController : MonoBehaviour
         {
             bool usedGroundJump = coyoteTimeCounter > 0f;
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, JumpForce);
+            AudioManager.PlayJump(!usedGroundJump);
             jumpBufferCounter = 0f;
             coyoteTimeCounter = 0f;
             jumpsRemaining = usedGroundJump ? Mathf.Max(0, maxJumps - 1) : Mathf.Max(0, jumpsRemaining - 1);
