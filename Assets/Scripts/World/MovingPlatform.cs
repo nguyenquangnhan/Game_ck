@@ -20,6 +20,7 @@ public class MovingPlatform : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
+        if (!gameObject.activeInHierarchy || !collision.gameObject.activeInHierarchy) return;
         if (collision.gameObject.GetComponent<PlayerController>() != null)
         {
             collision.transform.SetParent(transform);
@@ -28,7 +29,8 @@ public class MovingPlatform : MonoBehaviour
 
     private void OnCollisionExit2D(Collision2D collision)
     {
-        if (collision.gameObject.GetComponent<PlayerController>() != null)
+        if (!gameObject.activeInHierarchy || !collision.gameObject.activeInHierarchy) return;
+        if (collision.gameObject.GetComponent<PlayerController>() != null && collision.transform.parent == transform)
         {
             collision.transform.SetParent(null);
         }
