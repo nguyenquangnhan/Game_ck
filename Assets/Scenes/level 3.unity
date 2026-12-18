@@ -876,7 +876,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4294963936
   m_fontColor: {r: 0.88, g: 0.95, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -889,12 +889,12 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 26
+  m_fontSize: 24
   m_fontSizeBase: 26
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -1038,8 +1038,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 2.1000001
@@ -1099,6 +1099,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelGoal
   nextSceneName: level 4
+  requireAllBananas: 1
 --- !u!61 &261925890
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1523,8 +1524,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 2
@@ -1581,8 +1582,8 @@ Transform:
   m_GameObject: {fileID: 375430135}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 54.5, y: 2.4, z: 0}
-  m_LocalScale: {x: 0.72, y: 0.72, z: 1}
+  m_LocalPosition: {x: 54.3849, y: 3.6136, z: 0}
+  m_LocalScale: {x: 1.0147899, y: 1.4156901, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1659454183}
@@ -1602,7 +1603,14 @@ MonoBehaviour:
   patrolDistance: 2.8
   patrolSpeed: 2
   chaseSpeed: 5.6
+  searchSpeed: 3.2
   detectionRange: 7.5
+  verticalSightTolerance: 3.5
+  alertDuration: 0.3
+  searchDuration: 2.2
+  obstacleMask:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!61 &375430138
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3312,8 +3320,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.84
@@ -3552,8 +3560,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.76
@@ -3975,7 +3983,7 @@ Canvas:
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
   m_UseReflectionProbes: 0
-  m_AdditionalShaderChannelsFlag: 0
+  m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 50
@@ -4214,8 +4222,8 @@ Transform:
   m_GameObject: {fileID: 1018826071}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 39.5, y: 2.8, z: 0}
-  m_LocalScale: {x: 0.72, y: 0.72, z: 1}
+  m_LocalPosition: {x: 38.3624, y: 0.9312, z: 0}
+  m_LocalScale: {x: 1.0147899, y: 1.4156901, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1659454183}
@@ -4235,7 +4243,14 @@ MonoBehaviour:
   patrolDistance: 2.6
   patrolSpeed: 2
   chaseSpeed: 5.4
+  searchSpeed: 3.2
   detectionRange: 7.5
+  verticalSightTolerance: 3.5
+  alertDuration: 0.3
+  searchDuration: 2.2
+  obstacleMask:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!61 &1018826074
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4397,8 +4412,8 @@ Transform:
   m_GameObject: {fileID: 1052115125}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 26.5, y: 5, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.95, z: 1}
+  m_LocalPosition: {x: 38.57, y: 5.65, z: 0}
+  m_LocalScale: {x: -0.95, y: 0.95, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1659454183}
@@ -4419,6 +4434,12 @@ MonoBehaviour:
   fireInterval: 2.4
   launchSpeedX: 5
   launchSpeedY: 6
+  usePredictiveAI: 1
+  aggroRange: 14
+  bulletGravityScale: 1.4
+  leadFactor: 0.72
+  maxLaunchSpeed: 13.5
+  aimJitter: 0.45
 --- !u!61 &1052115128
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4945,6 +4966,12 @@ MonoBehaviour:
   fireInterval: 2.2
   launchSpeedX: 5.2
   launchSpeedY: 6.2
+  usePredictiveAI: 1
+  aggroRange: 14
+  bulletGravityScale: 1.4
+  leadFactor: 0.72
+  maxLaunchSpeed: 13.5
+  aimJitter: 0.45
 --- !u!61 &1161850521
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -6464,7 +6491,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4286213119
   m_fontColor: {r: 1, g: 0.42, b: 0.48, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -6477,12 +6504,12 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
+  m_fontSize: 26
   m_fontSizeBase: 28
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -6986,8 +7013,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 1.6
@@ -7391,7 +7418,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4285261567
   m_fontColor: {r: 1, g: 0.9, b: 0.42, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -7404,12 +7431,12 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
+  m_fontSize: 26
   m_fontSizeBase: 28
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -7553,8 +7580,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 1.8000001
@@ -14060,8 +14087,8 @@ Transform:
   m_GameObject: {fileID: 2051600520}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 22, y: 2.2, z: 0}
-  m_LocalScale: {x: 0.72, y: 0.72, z: 1}
+  m_LocalPosition: {x: 23.077, y: 1.5124, z: 0}
+  m_LocalScale: {x: 1.0147899, y: 1.4156901, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1659454183}
@@ -14081,7 +14108,14 @@ MonoBehaviour:
   patrolDistance: 3
   patrolSpeed: 2
   chaseSpeed: 5.2
+  searchSpeed: 3.2
   detectionRange: 7.5
+  verticalSightTolerance: 3.5
+  alertDuration: 0.3
+  searchDuration: 2.2
+  obstacleMask:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!61 &2051600523
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -14287,8 +14321,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.90000004
